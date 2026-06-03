@@ -1,0 +1,7 @@
+﻿dir : Cannot find path 'C:\s' because it does not exist.
+At line:2 char:33
++ ... rs\panwa\avora-crafts; dir /s /b > project_structure.txt 2>&1; cat pr ...
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\s:String) [Get-ChildItem], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
